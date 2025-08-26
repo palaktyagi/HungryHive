@@ -46,8 +46,8 @@ https://docs.google.com/document/d/1lVpNQX92-n-3YPk3KKtG4N4QuhS_mbW9FAak4AnJEzc/
 ###  
 ### **Integration with other SaaS**
 ### **AWS** 
-## **MongoDB Compass**
-## **Google Cloud Console** 
+### **MongoDB Compass**
+### **Google Cloud Console** 
 https://docs.google.com/document/d/1umPwYNJNpjt9ZyInHE8f3yvyqp34CrB-yXCfRedvjAQ/edit?tab=t.0
 
 ## **How to Run the Application:**
