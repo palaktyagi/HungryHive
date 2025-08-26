@@ -1,0 +1,551 @@
+   /* General Body Styling */
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+  }
+  
+  /* Banner Section */
+  .restaurant-banner {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background-color: #e6e6e6;
+  }
+  
+  .restaurant-banner-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.5);
+  }
+  
+  .restaurant-banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+  }
+  
+  .restaurant-name {
+    font-size: 3rem !important;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  
+  .restaurant-rating {
+    font-size: 2rem;
+    color: gold;
+  }
+  
+  /* Review and Map Section */
+  .review-map-section {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .review-submission {
+    width: 48%;
+  }
+  
+  .review-submission h2 {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  textarea {
+    width: 100%;
+    height: 120px;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+  }
+  
+  button {
+    padding: 12px 20px;
+    background-color: #8e0036;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 600;
+  }
+  
+  button:hover {
+    background-color: #6f0026;
+  }
+  
+  .restaurant-mapss {
+    width: 48%;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  /* Ratings Breakdown Section */
+  .ratings-section {
+    margin: 30px 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .ratings-breakdown-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+  }
+  
+  .progress-bar {
+    width: 80%;
+    background-color: #e0e0e0;
+    border-radius: 4px;
+    height: 10px;
+    margin-top: 5px;
+  }
+  
+  .progress-bar-filled {
+    height: 100%;
+    border-radius: 4px;
+  }
+  
+  .progress-bar span {
+    font-size: 1rem;
+    color: #555;
+  }
+  
+  .ratings-breakdown-item span {
+    font-size: 1.1rem;
+    color: #333;
+  }
+  
+  /* Reviews Section */
+  .reviews-section {
+    margin: 30px 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .review-item {
+    display: flex;
+    margin: 15px 0;
+  }
+  
+  .review-profile-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+  }
+  
+  .review-content {
+    justify-content: space-between;
+    /* display: flex; */
+    flex: 1;
+  }
+   
+  .review-content h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 5px;
+  }
+  
+  .review-rating {
+    font-size: 1.2rem;
+    color: gold;
+  }
+  
+  .review-content p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  
+  .review-actions select {
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+  }
+  
+  .review-actions select option {
+    font-size: 1rem;
+  }
+  
+  .review-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+  }
+  
+  .review-actions select {
+    margin-left: 10px;
+  }
+  
+  /* Font and Spacing Tweaks */
+  h1, h2, h3 {
+    font-weight: 600;
+  }
+  
+  h2 {
+    font-size: 1.5rem;
+  }
+  
+  h3 {
+    font-size: 1.2rem;
+  }
+  
+  button {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  
+  textarea {
+    font-size: 1rem;
+  }
+  
+  /* Add additional media queries for responsiveness */
+  @media (max-width: 768px) {
+    .review-map-section {
+      flex-direction: column;
+    }
+  
+    .review-submission,
+    .restaurant-mapss {
+      width: 100%;
+    }
+  }
+  
+  /* Review Actions Section */
+.review-actions {
+    position: relative;
+  }
+  
+  /* Dropdown Button (Three dots) */
+  .dropdown-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+  }
+  
+  /* Dropdown Menu */
+  .dropdown-menu {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 10px;
+    z-index: 1;
+  }
+  
+  .dropdown-menu button {
+    background: none;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    display: block;
+    width: 100%;
+    text-align: left;
+  }
+  
+  .dropdown-menu button:hover {
+    background-color: #f5f5f5;
+  }
+
+  .rating-text{
+    font-size: 30px;
+    color: white;
+    margin-bottom: 10px;
+  }
+
+  .restaurant-details-section {
+  margin-top: 40px;
+  padding: 20px;
+  /* background-color: #f9f9f9; */
+  border-radius: 10px;
+}
+
+.restaurant-details-section h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.restaurant-introduction, .restaurant-cuisine, .restaurant-hours {
+  margin-bottom: 20px;
+}
+
+.restaurant-introduction p, .restaurant-cuisine p {
+  font-size: 16px;
+  color: #555;
+}
+
+.restaurant-hours ul {
+  list-style: none;
+  padding: 0;
+}
+
+.restaurant-hours li {
+  font-size: 16px;
+  color: #555;
+}
+
+.restaurant-hours li strong {
+  font-weight: bold;
+}
+
+.restaurant-hours li + li {
+  margin-top: 5px;
+}
+
+/* Overall container for the details section */
+.restaurant-details-section {
+  margin-top: 40px;
+  padding: 30px;
+  /* background: linear-gradient(135deg, #f5f5f5, #e2e2e2); */
+  border-radius: 15px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.restaurant-details-section:hover {
+  box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.15);
+  transform: scale(1.02);
+}
+
+/* Heading styles */
+.restaurant-details-section h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Introduction section */
+.restaurant-introduction {
+  margin-bottom: 30px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.restaurant-introduction p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  font-family: 'Roboto', sans-serif;
+  font-style: italic;
+}
+
+/* Cuisine type section */
+.restaurant-cuisine {
+  margin-bottom: 30px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.restaurant-cuisine p {
+  font-size: 18px;
+  color: #666;
+  font-weight: 500;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Operating hours section */
+.restaurant-hours {
+  margin-bottom: 40px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.restaurant-hours ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.restaurant-hours li {
+  font-size: 16px;
+  color: #333;
+  font-weight: 500;
+  font-family: 'Arial', sans-serif;
+}
+
+.restaurant-hours li strong {
+  font-weight: bold;
+  color: #8e0036;
+}
+
+/* Hover effect for the list items */
+.restaurant-hours li:hover {
+  color: #8e0036;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Responsive styling for smaller screens */
+@media screen and (max-width: 768px) {
+  .restaurant-hours ul {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Overall details container */
+.restaurant-details-section {
+  padding: 30px;
+  /* background: linear-gradient(135deg, #f8f8f8, #e9e9e9); */
+  border-radius: 15px;
+  /* box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); */
+  margin-top: 40px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  /* transition: all 0.3s ease; */
+}
+
+.restaurant-details-section:hover {
+  transform: scale(1.03);
+  box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Basic Restaurant Details */
+.restaurant-details {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  /* margin-bottom: 30px; */
+  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); */
+}
+
+.restaurant-details h3 {
+  font-size: 24px;
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.restaurant-details p {
+  font-size: 18px;
+  color: #555;
+  font-weight: 400;
+  line-height: 1.5;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Location section */
+.restaurant-location {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  /* margin-bottom: 30px; */
+}
+
+.restaurant-location i {
+  font-size: 30px;
+  color: #8e0036;
+}
+
+.restaurant-location p {
+  font-size: 18px;
+  color: #555;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Operating Hours section */
+.restaurant-hours {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.restaurant-hours ul {
+  list-style: none;
+  padding: 0;
+}
+
+.restaurant-hours li {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+  color: #555;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.restaurant-hours li i {
+  margin-right: 10px;
+  font-size: 22px;
+  color: #8e0036;
+}
+
+.restaurant-hours li span {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Hover effects */
+.restaurant-details:hover,
+.restaurant-location:hover,
+.restaurant-hours:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
+
+/* Responsive design for mobile */
+@media screen and (max-width: 768px) {
+  .restaurant-details-section {
+    padding: 20px;
+  }
+
+  .restaurant-location {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .restaurant-location i {
+    margin-bottom: 10px;
+  }
+}
+
+  

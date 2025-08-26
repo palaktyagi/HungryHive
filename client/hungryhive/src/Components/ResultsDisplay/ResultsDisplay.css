@@ -1,0 +1,62 @@
+.restaurant-displays {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+  }
+  
+  .restaurant-listt {
+    width: 40%;
+    height: 640px; /* Ensure this height matches the right side */
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto; /* Enables scroll when the content overflows */
+  }
+  
+  .restaurant-listt h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  
+  .restaurant-listt ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .restaurant-listt li {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .restaurant-listt li.active {
+    background-color: #f1f1f1;
+  }
+  
+  .restaurant-listt img {
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+  }
+  
+  .restaurant-infoos h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  
+  .restaurant-infoos p {
+    margin: 5px 0;
+    color: #555;
+  }
+  
+  .restaurant-map {
+    width: 55%;
+    height: 640px; /* Ensure both the left and right columns have equal height */
+    background-color: #eaeaea;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  

@@ -1,0 +1,82 @@
+/* Admin Page Styling */
+.admin-container {
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  margin-top: 50px;
+  background: #fff;
+  padding: 30px;
+  width: 100%;
+  max-width: 800px;
+  align-items: center;
+  border-radius: 30px;
+  height: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.admin-title {
+  color: #8e0036;
+  font-size: 40px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.admin-underline {
+  width: 120px;
+  height: 6px;
+  background: #8e0036;
+  border-radius: 9px;
+}
+
+.restaurant-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #eaeaea;
+  border-radius: 10px;
+}
+
+.restaurant-table th, 
+.restaurant-table td {
+  padding: 12px 20px;
+  text-align: left;
+  font-size: 18px;
+  border-bottom: 1px solid #ddd;
+}
+
+.restaurant-table th {
+  background-color: #8e0036;
+  color: white;
+  border-radius: 6px 6px 0 0;
+}
+
+.restaurant-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.restaurant-table tr:hover {
+  background-color: #ddd;
+}
+
+.restaurant-table td {
+  color: #333;
+}
+
+/* Delete Button Styling */
+.delete-button {
+  background-color: transparent;
+  border: none;
+  color: #ff4d4d;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.delete-button:hover {
+  color: #cc0000;
+}
+
+/* Duplicate Row Styling */
+.duplicate {
+  border: 2px solid red;   /* Red border for duplicate rows */
+  border-radius: 8px;       /* Rounded corners for the border */
+}

@@ -1,0 +1,108 @@
+.restaurant-card {
+    display: flex;
+    flex-direction: column;
+    width: 320px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.restaurant-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Image */
+.restaurant-card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Card Body */
+.restaurant-card-body {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Restaurant Name */
+.restaurant-name {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+/* Description */
+.restaurant-description {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+/* Info Section */
+.restaurant-info p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+  color: #444;
+}
+
+.restaurant-info strong {
+  font-weight: bold;
+  color: #222;
+}
+
+.restaurant-info p:last-child {
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+/* Card Actions (Buttons) */
+.card-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-actions .btn {
+  flex: 1;
+  margin: 0 5px;
+  padding: 10px 0;
+  font-size: 0.9rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.card-actions .btn-primary {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.card-actions .btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.card-actions .btn-danger {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.card-actions .btn-danger:hover {
+  background-color: #c82333;
+}
+  
+/* Responsive design */
+@media (min-width: 768px) {
+  .restaurant-card {
+    width: 350px; /* Slightly wider cards on larger screens */
+  }
+}

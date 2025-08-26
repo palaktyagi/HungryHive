@@ -1,0 +1,92 @@
+/* Navbar Styles */
+.common-navbar {
+    background-color: #fff; /* White background */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+    width: 100%;
+    /* position: fixed;
+    top: 0;
+    z-index: 1000; */
+    padding: 10px 20px;
+}
+
+.common-navbar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* Logo and Project Title */
+.common-navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-image {
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #8e0036;
+}
+
+.project-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #8e0036; /* Matches "Restaurant List" title color */
+    margin-bottom: 0;
+}
+
+/* Welcome Message and Profile */
+.common-navbar-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.welcome-message {
+    font-size: 20px;
+    font-weight: 700;
+    color: #8e0036; /* Matches "Restaurant List" title color */
+    text-transform: capitalize; /* Capitalize the username for a professional look */
+    font-family: 'Roboto', sans-serif; /* Professional font */
+    letter-spacing: 0.5px;
+    margin-bottom: 0;
+}
+
+.common-navbar-profile svg {
+    cursor: pointer;
+    font-size: 28px;
+    color: #8e0036; /* Matches the text color */
+    transition: color 0.3s ease;
+}
+
+.common-navbar-profile svg:hover {
+    color: #661029; /* Darker shade on hover for interactivity */
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .common-navbar-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .common-navbar-logo {
+        margin-bottom: 10px;
+    }
+
+    .common-navbar-profile {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Additional Styling for Consistency */
+.common-navbar + .content {
+    margin-top: 70px; /* Ensures content does not overlap with navbar */
+    padding: 20px;
+}

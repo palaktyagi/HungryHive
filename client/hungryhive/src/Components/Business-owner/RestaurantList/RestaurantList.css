@@ -1,0 +1,46 @@
+.restaurant-list-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+  /* background: linear-gradient(to bottom right, #e66465, #9198e5); */
+}
+
+/* Header with title and button aligned horizontally */
+.owner-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+/* Add Restaurant Button */
+.add-restaurant-btn-wrapper .add-restaurant-btn {
+  padding: 10px 15px;
+  font-size: 1rem;
+  background-color: #8e0036;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+
+  margin: 0;/* Ensure no additional margin is applied */
+  font-family: inherit;
+  line-height: normal;
+  text-transform: none;
+  box-shadow: none; /* Remove any shadows from generic styles */
+  appearance: none;
+}
+
+.add-restaurant-btn-wrapper .add-restaurant-btn:hover {
+  background-color: #6c002d;
+  transform: scale(1.05);
+}
+
+/* Restaurant List Grid */
+.restaurant-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}

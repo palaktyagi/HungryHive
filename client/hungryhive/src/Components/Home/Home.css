@@ -1,0 +1,101 @@
+.home-page {
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.hero-image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px; /* Increased spacing for better separation */
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 1200px; /* Set a maximum width for large screens */
+  height: auto;
+  border-radius: 12px; /* Slightly larger radius for a modern look */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.page-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: whitesmoke; /* Darker color for readability */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.filter-message {
+  font-size: 18px;
+  text-align: center;
+  color: #666; /* Muted text for better hierarchy */
+  margin-bottom: 20px;
+}
+
+.restaurant-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Adjusted for smaller card widths */
+  gap: 24px; /* Consistent spacing across devices */
+  padding: 0 10px;
+}
+
+/* Media queries for better responsiveness */
+@media (max-width: 1024px) {
+  .page-title {
+    font-size: 32px;
+    margin-bottom: 18px;
+  }
+
+  .hero-image img {
+    width: 95%;
+  }
+
+  .filter-message {
+    font-size: 16px;
+    margin-bottom: 18px;
+  }
+
+  .restaurant-list {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 28px;
+    margin-bottom: 16px;
+  }
+
+  .hero-image img {
+    width: 100%;
+  }
+
+  .filter-message {
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .restaurant-list {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Slightly smaller cards for compactness */
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 24px;
+    margin-bottom: 14px;
+  }
+
+  .filter-message {
+    font-size: 14px;
+    margin-bottom: 14px;
+  }
+
+  .restaurant-list {
+    grid-template-columns: 1fr; /* Single column for very small screens */
+    gap: 14px;
+  }
+}

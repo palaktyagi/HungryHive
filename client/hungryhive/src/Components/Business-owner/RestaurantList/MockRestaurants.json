@@ -1,0 +1,74 @@
+[
+    {
+      "id": 1,
+      "name": "The Gourmet Kitchen",
+      "description": "A fine dining restaurant offering a fusion of global cuisines.",
+      "photo": "https://www.visitduncan.org/wp-content/uploads/2015/11/2000px-Dominos_pizza_logo.svg_.png",
+      "contactInfo": "987-654-3210",
+      "hours": "11:00 AM - 10:00 PM",
+      "address": "123 Main St, Springfield, IL"
+    },
+    {
+      "id": 2,
+      "name": "Pizza Palace",
+      "description": "Serving the best wood-fired pizzas in town with fresh toppings.",
+      "photo": "https://www.visitduncan.org/wp-content/uploads/2015/11/2000px-Dominos_pizza_logo.svg_.png",
+      "contactInfo": "555-123-4567",
+      "hours": "12:00 PM - 11:00 PM",
+      "address": "456 Elm St, Springfield, IL"
+    },
+    {
+      "id": 3,
+      "name": "Sushi World",
+      "description": "A Japanese restaurant specializing in sushi, sashimi, and tempura.",
+      "photo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQa3G1J2cTughlFdFSzp5FH9hWqAzHL8xkjcA&s",
+      "contactInfo": "222-333-4444",
+      "hours": "11:00 AM - 9:00 PM",
+      "address": "789 Oak St, Springfield, IL"
+    },
+    {
+      "id": 4,
+      "name": "Burger Shack",
+      "description": "Juicy burgers with a variety of toppings, and hand-cut fries.",
+      "photo": "https://source.unsplash.com/400x300/?burger,fastfood",
+      "contactInfo": "111-222-3333",
+      "hours": "10:00 AM - 10:00 PM",
+      "address": "321 Maple Ave, Springfield, IL"
+    },
+    {
+      "id": 5,
+      "name": "Café Delight",
+      "description": "Cozy coffee shop with homemade pastries and sandwiches.",
+      "photo": "https://source.unsplash.com/400x300/?coffee,cafe",
+      "contactInfo": "444-555-6666",
+      "hours": "8:00 AM - 6:00 PM",
+      "address": "654 Pine St, Springfield, IL"
+    },
+    {
+      "id": 6,
+      "name": "Taco Fiesta",
+      "description": "Authentic Mexican food with tacos, burritos, and margaritas.",
+      "photo": "https://source.unsplash.com/400x300/?tacos,mexican",
+      "contactInfo": "777-888-9999",
+      "hours": "11:00 AM - 10:00 PM",
+      "address": "987 Cedar Ave, Springfield, IL"
+    },
+    {
+      "id": 7,
+      "name": "Indian Spice",
+      "description": "Traditional Indian dishes with flavorful curries and tandoori.",
+      "photo": "https://source.unsplash.com/400x300/?indian,curry",
+      "contactInfo": "123-456-7890",
+      "hours": "12:00 PM - 10:00 PM",
+      "address": "147 Birch Ln, Springfield, IL"
+    },
+    {
+      "id": 8,
+      "name": "Mediterranean Grill",
+      "description": "Healthy Mediterranean cuisine with kebabs and falafel.",
+      "photo": "https://source.unsplash.com/400x300/?mediterranean,food",
+      "contactInfo": "333-444-5555",
+      "hours": "10:00 AM - 9:00 PM",
+      "address": "258 Willow St, Springfield, IL"
+    }
+]

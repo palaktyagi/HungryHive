@@ -1,0 +1,65 @@
+.add-edit-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+  
+.add-edit-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.add-edit-message {
+    font-size: 14px;
+    color: red;
+    margin-bottom: 10px;
+    text-align: center;
+}
+  
+.add-edit-form input,
+.add-edit-form textarea,
+.add-edit-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+  
+.add-edit-form textarea {
+    resize: vertical;
+}
+
+.add-edit-form select {
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.add-edit-form select:focus {
+    outline: none;
+    border-color: #28a745;
+    box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+}
+  
+.add-edit-form .btn-success {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #28a745;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+  
+.add-edit-form .btn-success:hover {
+    background-color: #218838;
+}
+  
+.add-edit-form select option {
+    font-size: 14px;
+}

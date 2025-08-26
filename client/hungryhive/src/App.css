@@ -1,0 +1,6 @@
+/* App.css */
+.navbar + .content {
+    margin-top: 70px; /* Adjust based on the height of your CommonNavbar */
+    padding: 20px;
+}
+  
