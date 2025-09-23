@@ -9,10 +9,6 @@ const OwnerCard = ({ restaurant }) => {
   const handleEditNewRestaurant = () => {
     navigate(`/businessOwner/restaurants/edit/${restaurant.name}`, { state: { isEditMode: true, restaurantData: restaurant } }); // Navigate to the Add New Restaurant page
   };
-
-  // uploads/1733484435825-Snow_In_Garden.jpg.jpg
-  // const baseURL = 'http://54.183.118.189:5000/server/uploads/1733484435825-Snow_In_Garden.jpg.jpg'
-  // /Users/kmon/Developer/202_project/team-project-cmpe202-01-helloworld/server/uploads
   const baseURL = 'http://54.183.118.189:5000';
   console.log(`${baseURL}/${restaurant?.photos || 'uploads/placeholder.jpg'}`);
 
