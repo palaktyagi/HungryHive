@@ -6,11 +6,11 @@ import ConfirmModal from './ConfirmModal';  // Import the modal component
 
 const Admin = () => {
   const [restaurants, setRestaurants] = useState([
-    { id: 1, name: 'Tasty', location: 'Alameda', owner: 'Ritika' },
+    { id: 1, name: 'Tasty', location: 'Alameda', owner: 'Arav' },
     { id: 2, name: 'Tasty2', location: 'Colonade', owner: 'Palak' },
-    { id: 3, name: 'Chicken', location: '101', owner: 'Adithya' },
-    { id: 4, name: 'Tasty3', location: 'Centerra', owner: 'Kunal' },
-    { id: 5, name: 'Tasty', location: 'Alameda', owner: 'Riti' },  // Duplicate entry
+    { id: 3, name: 'Chicken', location: '101', owner: 'Mugdha' },
+    { id: 4, name: 'Tasty3', location: 'Centerra', owner: 'Arushi' },
+    { id: 5, name: 'Tasty', location: 'Alameda', owner: 'Ara' },  // Duplicate entry
   ]);
   const [owners, setOwners] = useState([]);
   const [loading, setLoading] = useState(true);
